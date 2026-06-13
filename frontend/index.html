@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IWU VisaMate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= HOMEPAGE / REPORT ================= -->
+  <div id="landing-page">
+
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">🎓</div>
+        IWU VisaMate
+      </div>
+
+      <div class="nav-links">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#integration">Integration</a>
+        <a href="#data">Data</a>
+        <a href="#value">Value</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">
+          Generative AI Use Case · International Student Support
+        </span>
+
+        <h1>IWU VisaMate</h1>
+
+        <p class="hero-subtitle">
+          An AI-powered immigration guidance assistant designed to help
+          international students understand F-1 visas, CPT, OPT, I-20,
+          SEVIS, travel, and employment rules with clarity and confidence.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#problem" class="secondary-btn">Explore Project</a>
+          <button id="start-chat-btn" class="primary-btn">Start Chatting →</button>
+        </div>
+
+        <div class="tech-stack">
+          <span>OpenAI API</span>
+          <span>Express.js</span>
+          <span>JavaScript</span>
+          <span>GitHub Pages</span>
+          <span>Future RAG</span>
+        </div>
+      </div>
+
+      <div class="hero-chat-preview">
+        <div class="preview-header">
+          <strong>IWU VisaMate</strong>
+          <span>● AI Assistant Online</span>
+        </div>
+
+        <div class="preview-body">
+          <div class="preview-message bot">
+            Hi Scholar! What would you like help with today?
+          </div>
+
+          <div class="preview-message user">
+            Can I work off-campus before OPT?
+          </div>
+
+          <div class="preview-message bot">
+            Generally, F-1 students should not begin off-campus work unless
+            they have proper authorization such as CPT or OPT.
+            <div class="preview-sources">
+              <span>USCIS</span>
+              <span>ICE</span>
+              <span>Study in the States</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="showcase-section">
+      <p class="section-label">Business Problem</p>
+      <h2>Visa guidance is complex, repetitive, and time-sensitive.</h2>
+
+      <p>
+        International students often struggle to find clear answers about
+        CPT, OPT, I-20s, SEVIS, travel rules, visa interviews, and employment
+        authorization. A misunderstanding can affect immigration status,
+        work eligibility, or travel plans.
+      </p>
+
+      <div class="metric-grid">
+        <div class="metric-card">
+          <h3>5+</h3>
+          <p>Official source areas students may need to check.</p>
+        </div>
+
+        <div class="metric-card">
+          <h3>24/7</h3>
+          <p>Need for guidance outside office hours.</p>
+        </div>
+
+        <div class="metric-card">
+          <h3>High</h3>
+          <p>Compliance risk when work or travel rules are misunderstood.</p>
+        </div>
+
+        <div class="metric-card">
+          <h3>Fast</h3>
+          <p>AI can reduce repeated first-level questions.</p>
+        </div>
+      </div>
+
+      <p class="small-note">
+        Note: These are project presentation assumptions, not official IWU institutional statistics.
+      </p>
+    </section>
+
+    <section id="solution" class="showcase-section">
+      <p class="section-label">AI Solution</p>
+      <h2>A guardrailed GenAI chatbot with future RAG support.</h2>
+
+      <p>
+        IWU VisaMate uses OpenAI through a protected Express backend.
+        The chatbot is controlled by a custom system prompt that defines
+        its persona, scope, official information sources, response structure,
+        and safety guardrails.
+      </p>
+
+      <div class="two-column">
+        <div class="info-card">
+          <h3>Current MVP</h3>
+          <ul>
+            <li>Modern web-based chatbot interface</li>
+            <li>OpenAI-powered responses</li>
+            <li>Custom prompt instructions</li>
+            <li>Official source cards</li>
+            <li>Guardrails for risky immigration questions</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Future RAG Enhancement</h3>
+          <ul>
+            <li>Retrieve approved IWU documents</li>
+            <li>Search official government guidance</li>
+            <li>Use relevant chunks in responses</li>
+            <li>Improve accuracy and source grounding</li>
+            <li>Add dynamic citations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="integration" class="showcase-section">
+      <p class="section-label">Product Integration</p>
+      <h2>Designed to fit into existing student support systems.</h2>
+
+      <p>
+        VisaMate can be embedded into the IWU international student services
+        page, student portal, admissions checklist, or orientation resources.
+        It acts as first-level guidance, not a replacement for the DSO.
+      </p>
+
+      <div class="architecture-flow">
+        <div>Student</div>
+        <span>↓</span>
+        <div>VisaMate Web App</div>
+        <span>↓</span>
+        <div>Express Backend</div>
+        <span>↓</span>
+        <div>OpenAI API</div>
+        <span>↓</span>
+        <div>Official Source Cards</div>
+      </div>
+    </section>
+
+    <section id="data" class="showcase-section">
+      <p class="section-label">Data Details</p>
+      <h2>Official sources first. Cleaner data through future RAG.</h2>
+
+      <p>
+        The MVP does not store student conversations. It uses prompt-based
+        restrictions and source cards to guide users toward official references.
+        A future version can use uploaded documents, cloud storage, and vector
+        search for retrieval-augmented generation.
+      </p>
+
+      <div class="source-grid">
+        <div>USCIS</div>
+        <div>ICE</div>
+        <div>Study in the States</div>
+        <div>Travel.State.Gov</div>
+        <div>DOL</div>
+      </div>
+
+      <div class="data-grid">
+        <div>
+          <h3>Source of Data</h3>
+          <p>Official government websites, future IWU PDFs, approved FAQ files, and student support documents.</p>
+        </div>
+
+        <div>
+          <h3>Data Quality</h3>
+          <p>Only official and authoritative sources are used. Blogs, forums, and unofficial summaries are avoided.</p>
+        </div>
+
+        <div>
+          <h3>Preprocessing</h3>
+          <p>Future RAG can clean text, remove duplicates, chunk documents, standardize headings, and attach metadata.</p>
+        </div>
+
+        <div>
+          <h3>Storage</h3>
+          <p>Current MVP is stateless. Future version can use cloud storage and a vector database.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="value" class="showcase-section">
+      <p class="section-label">Value Add</p>
+      <h2>Faster answers, safer guidance, and better student experience.</h2>
+
+      <div class="value-grid">
+        <div class="value-card">
+          <h3>Efficiency Gains</h3>
+          <p>
+            Reduces repeated basic questions about CPT, OPT, SEVIS, I-20s,
+            travel, and visa interview preparation.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <h3>Accuracy Improvements</h3>
+          <p>
+            Uses official-source restrictions, response guardrails, and
+            cautious language for high-risk immigration topics.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <h3>Student Experience</h3>
+          <p>
+            Provides friendly, plain-English explanations that help students
+            feel more confident and informed.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase-section">
+      <p class="section-label">Future Enhancements</p>
+      <h2>From MVP to full RAG-based student assistant.</h2>
+
+      <div class="future-grid">
+        <div>RAG with IWU documents</div>
+        <div>Conversation memory</div>
+        <div>Dynamic source citations</div>
+        <div>Student portal login</div>
+        <div>Analytics dashboard</div>
+        <div>Multi-language support</div>
+      </div>
+
+      <div class="final-cta">
+        <h2>Ready to try VisaMate?</h2>
+        <p>
+          Ask questions about CPT, OPT, F-1 visas, SEVIS, I-20 requirements,
+          travel, and employment rules.
+        </p>
+        <button id="start-chat-btn-bottom" class="primary-btn">Start Chatting →</button>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ================= CHAT PAGE ================= -->
+  <div id="chat-page" class="chat-page hidden">
+
+    <header class="chat-header">
+      <div>
+        <h2>IWU VisaMate</h2>
+        <p>Ask about F-1, CPT, OPT, I-20, SEVIS, and visa prep.</p>
+      </div>
+
+      <button id="new-chat-btn">+ New Chat</button>
+    </header>
+
+    <main id="chat-container" class="chat-container">
+      <div class="message bot-message">
+        <div class="avatar">V</div>
+        <div class="bubble">
+          Hi, I’m VisaMate 👋 What would you like help with today?
+        </div>
+      </div>
+    </main>
+
+    <section class="suggestions">
+      <button>What documents do I need for F-1 visa?</button>
+      <button>Explain CPT vs OPT</button>
+      <button>What is SEVIS fee?</button>
+    </section>
+
+    <section class="composer">
+      <input id="user-input" type="text" placeholder="Message VisaMate..." />
+      <button id="send-btn">➤</button>
+    </section>
+
+    <p class="chat-disclaimer">
+      General guidance only. Confirm with IWU DSO, USCIS, or an immigration attorney.
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
